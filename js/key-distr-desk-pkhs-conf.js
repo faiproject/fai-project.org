@@ -2,7 +2,7 @@
 const suites = new Map([
     ["default", "bookworm"],
     ["bookworm", "Debian 12 Bookworm (stable)"],
-    ["trixie", "Debian 13 Trixie (testing)"]
+    ["trixie", "Debian 13 Trixie (stable)"]
 ]);
 
 // default must be set at the top of the map
